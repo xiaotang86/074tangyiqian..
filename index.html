@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>074唐怡倩</title>
+    <style>
+        *{
+            list-style: none;
+            text-decoration: none;
+            font-size: 20px;
+            color:black;
+        }
+        .yijihezi{
+            display: flex;
+            justify-content: center;
+            align-items: center;  
+            width: 100px;
+            height: 400px;  
+            margin: 50px;
+        }
+        .yijiliebiao>li{
+            /* 取消浮动改为块级元素垂直/纵向排列 
+            display: block; */
+            float: right;
+            background-color: #93b1e8;
+            width: 90px;
+            height: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+        .erjihezi{
+            position: absolute;
+            left: 190px; /* 从右侧展开 */
+            width: 130px; /* 横向展开宽度 */
+            height: 135px;
+            background-color:#eddfbd;
+            border-radius: 5px;
+            display: none;
+        } 
+        .erjiliebiao{
+            padding: 0px;
+        }
+        .erjiliebiao li{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            list-style: none;
+            margin:  12px;
+            /* 四周都是12，但是生效的只有上下 */
+        }
+        /* 鼠标悬停显示二级标签 */
+        .yijiliebiao>li:hover>.erjihezi{
+            display: flex;
+            align-items: center; 
+            /* 二级标签内文字垂直居中 */
+        }
+    </style>
+</head>
+<body>
+    <div class="yijihezi">
+        <ul class="yijiliebiao">
+            <li>
+                <a href="#">电子产品</a>
+                <div class="erjihezi">
+                    <ul class="erjiliebiao">
+                        <li><a href="#">智能手机</a></li>
+                        <li><a href="#">笔记本电脑</a></li>
+                        <li><a href="#">平板电脑</a></li>
+                    </ul>
+                </div>
+            </li>
+            <li>
+                <a href="#">户外运动</a>
+                <div class="erjihezi">
+                    <ul class="erjiliebiao">
+                        <li><a href="#">登山装备</a></li>
+                        <li><a href="#">跑步鞋</a></li>
+                        <li><a href="#">运动服装</a></li>
+                    </ul>
+                </div>
+            </li>
+            <li>
+                <a href="#">家居用品</a>
+                <div class="erjihezi">
+                    <ul class="erjiliebiao">
+                        <li><a href="#">床上用品</a></li>
+                        <li><a href="#">厨房用具</a></li>
+                        <li><a href="#">装饰摆件</a></li>
+                    </ul>
+                </div>
+            </li>
+        </ul>
+    </div>
+</body>
+</html>
